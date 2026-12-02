@@ -2,7 +2,7 @@
 description: "从旋转矩阵到 SE(3)：机器人位姿表示的系统讲解，含 Rodrigues 公式推导、Python 逐句实现与边界测试"
 ---
 
-> 本文是「位姿与刚体几何」系列第 1 篇。配套代码：[`code/se3_demo.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/se3_demo.py)，所有结论都可以用脚本复现，建议边读边跑。
+> 配套代码：[`code/se3_demo.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/se3_demo.py)，所有结论都可以用脚本复现，建议边读边跑。
 
 ## 直觉层
 
@@ -76,7 +76,6 @@ $$
 ![三种插值方式偏离真实半程旋转的角度误差（绕倾斜轴旋转 1°→90°）](figs/fig01-interp-error.png)
 
 *图：多轴耦合下，欧拉角线性插值的偏差随转角按 1−cos(θ/2) 增长，90° 处达 10.66°；四元数插值始终为 0。数据来自配套实验，可用 `code/se3_demo.py --plot` 复现。*
-
 
 单轴旋转时三者都没问题，坑全在**多轴耦合**。配套代码的验证 `[5]` 做了一个实验：绕一根倾斜轴从单位阵转到 90°，比较"取一半"时各种插值方法偏离真实半程姿态多少度：
 

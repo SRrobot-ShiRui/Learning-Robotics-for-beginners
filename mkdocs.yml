@@ -458,6 +458,9 @@ nav:
   - "16 kalman filter geometry": "Robot_Alchemy/16-kalman-filter-geometry.md"
   - "17 what deployment really means": "Robot_Alchemy/17-what-deployment-really-means.md"
   - "18 why roomba knows where it is": "Robot_Alchemy/18-why-roomba-knows-where-it-is.md"
+  - "19 factor graph and sliding window": "Robot_Alchemy/19-factor-graph-and-sliding-window.md"
+  - "20 data flywheel math": "Robot_Alchemy/20-data-flywheel-math.md"
+  - "21 why robots must forget": "Robot_Alchemy/21-why-robots-must-forget.md"
 
 theme:
   name: material

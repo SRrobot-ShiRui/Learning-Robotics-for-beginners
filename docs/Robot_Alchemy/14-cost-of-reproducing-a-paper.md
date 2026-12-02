@@ -6,7 +6,7 @@ level: 入门
 
 > **一句话结论**：复现一篇机器人论文，最贵的从来不是 GPU，而是人——算力只占总成本的 6.7%~10.2%，而工程师时间、遥操作数据采集和真机机时才是大头；把 GPU 单价降到原来的 1/8，总成本只降 6.76%，把数据规模翻 20 倍，总成本也只涨 5.04 倍。
 
-> 前沿篇，故事化拆解 + 可复现核算模型。承接 [第 09 篇 sim2real](09-rl-humanoid-sim2real.md) 与 [第 11 篇 世界模型](11-world-model-for-robots.md)：这两篇里「再采 10 倍数据」「再训一轮」的代价，在这里第一次被算成钱。配套代码：[`code/repro_cost.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/repro_cost.py)。
+> 承接 [第 09 篇 sim2real](09-rl-humanoid-sim2real.md) 与 [第 11 篇 世界模型](11-world-model-for-robots.md)：这两篇里「再采 10 倍数据」「再训一轮」的代价，在这里第一次被算成钱。配套代码：[`code/repro_cost.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/repro_cost.py)。
 
 ## 三个月，和一张没人算过的账单
 

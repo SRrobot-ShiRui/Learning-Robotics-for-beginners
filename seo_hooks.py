@@ -13,6 +13,10 @@ v4（2026-11-16，GEO 强化第二轮）：
 v4.1（2026-11-23）：摘要规范升级——description 与开头导读块只写本文相关内容，
   去掉栏目期数 / 版本对比 / 交付目录 / 分镜 / 订阅更新频率等非本文信息；
   CollectionPage 与 llms.txt 的篇数一律由扫描结果动态生成，不再写死。
+
+v4.2（2026-11-30）：摘要规范 v2——全站免费版（含开头导读块）清理栏目定位语 /
+  系列主线编号 / 类型自述 / 埋钩子预告等本文以外文字；分镜脚本等交付元信息
+  在免费版全文零容忍；标题/日期/关键词映射补 19/20/21。
 """
 import json
 import re
@@ -38,13 +42,18 @@ PUBLISH_DATES = {
     "16-kalman-filter-geometry": "2026-11-23",
     "17-what-deployment-really-means": "2026-11-23",
     "18-why-roomba-knows-where-it-is": "2026-11-23",
+    "19-factor-graph-and-sliding-window": "2026-11-30",
+    "20-data-flywheel-math": "2026-11-30",
+    "21-why-robots-must-forget": "2026-11-30",
 }
 
 DEFAULT_KEYWORDS = (
     "机器人学,机器人炼金术,SE(3),运动学,动力学,RNEA,雅可比,逆运动学,"
     "正运动学,接触力学,摩擦锥,互补条件,LCP,状态估计,IMU漂移,论文复现,"
     "人形机器人,具身智能,世界模型,VLA,sim2real,平衡控制,"
-    "卡尔曼滤波,EKF,误差状态卡尔曼滤波,ESKF,因子图,滑窗优化,里程计,定位,部署判据,可靠性"
+    "卡尔曼滤波,EKF,误差状态卡尔曼滤波,ESKF,因子图,滑窗优化,里程计,定位,部署判据,可靠性,"
+    "Schur补,边缘化,FEJ,回环检测,位姿图,稀疏矩阵,高斯牛顿,GTSAM,"
+    "数据飞轮,学习曲线,边际收益递减,数据多样性,缩放定律,采集成本,预算分配"
 )
 
 SECTION_NAME = "机器人炼金术"
@@ -72,6 +81,9 @@ ARTICLE_TITLES = {
     "16-kalman-filter-geometry": "卡尔曼滤波的几何解释：它不是公式，是高斯分布的搬运",
     "17-what-deployment-really-means": "人形机器人「部署」到底看什么：从演示视频到工时账单",
     "18-why-roomba-knows-where-it-is": "你家的扫地机器人，可能比人形机器人更懂「我在哪」",
+    "19-factor-graph-and-sliding-window": "因子图与滑窗优化：VIO/SLAM 为什么最终都收敛到这张图",
+    "20-data-flywheel-math": "数据飞轮的数学：为什么「再采 10 倍数据」有时只是浪费",
+    "21-why-robots-must-forget": "机器人为什么必须「边走边忘」：记得越全，反而越容易走丢",
 }
 
 LEVEL_MAP = {"入门": "Beginner", "进阶": "Intermediate", "硬核": "Expert"}

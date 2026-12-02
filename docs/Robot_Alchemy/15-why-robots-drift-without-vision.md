@@ -6,7 +6,7 @@ level: 入门
 
 > **一句话结论**：纯惯性导航的误差不是「越走越偏一点」，而是**随时间平方爆炸**——加速度计一个只有 0.02 m/s² 的零偏，被积分两次，10 秒就变成 1 米；换更贵的 IMU 只能线性改善，真正的解法是让 IMU 不再「闭着眼」，也就是把另一类传感器的观测融合进来。
 
-> 爆款加更，不占用正片节奏。本文为后续「卡尔曼滤波」「状态估计」「1 kHz 控制环路」埋钩子：你会先在这里看到问题有多刺眼，再去那里看到解法。配套代码：[`code/imu_drift.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/imu_drift.py)。
+> 配套代码：[`code/imu_drift.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/imu_drift.py)。
 
 ## 闭着眼走十步，你大概还能走直
 

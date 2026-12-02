@@ -6,7 +6,7 @@ level: 进阶
 
 > **一句话结论**：接触不是「给地面加一根弹簧」，而是一组**不允许穿透、不允许拉力、切向力有上限**的互补约束；机器人仿真里足端发抖、夹爪打滑、接触力调不准，大半源于把这条硬约束近似成了软弹簧，于是约束本身开始振荡。
 
-> 本文是「动力学与接触」块第 2 篇（主线 M3），承接 [第 10 篇 RNEA](10-rigid-body-dynamics-rnea.md) 与 [第 12 篇 为什么被推就倒](12-why-robots-fall-when-pushed.md)——上篇讲的「脚底能给多大力矩」在这里有了严格定义。配套代码：[`code/contact_demo.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/contact_demo.py)，仅依赖 numpy/matplotlib，`--plot` 可复现文中全部数字与三张图。
+> 配套代码：[`code/contact_demo.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/contact_demo.py)，仅依赖 numpy/matplotlib，`--plot` 可复现文中全部数字与三张图。
 
 ## 直觉层：桌面不会把你吸住
 

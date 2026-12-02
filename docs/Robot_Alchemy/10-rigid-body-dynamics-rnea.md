@@ -5,7 +5,7 @@ keywords: "刚体动力学,RNEA,牛顿欧拉递推,质量矩阵,重力补偿,逆
 
 > **一句话结论**：逆动力学要回答的是「关节该输出多大力矩，才能完成这个动作」，RNEA（递归牛顿-欧拉算法）用一次从基座到末端的前向递推传播运动、一次从末端回基座的后向递推累加受力，把复杂度从显式组装质量矩阵的 O(n²) 降到 O(n)，因此成为几乎所有机器人动力学库的默认实现。
 
-> 本文是「动力学」系列第 1 篇（主线 M3）。前置阅读：[第 07 篇 正运动学](07-forward-kinematics-dh-poe.md)、[第 08 篇 逆运动学](08-inverse-kinematics-dls.md)——运动学只管「怎么动」，动力学管「要用多大力」。配套代码：[`code/rnea_demo.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/rnea_demo.py)，仅依赖 numpy/matplotlib，文中全部数字可用 `--plot` 复现。
+> 前置阅读：[第 07 篇 正运动学](07-forward-kinematics-dh-poe.md)、[第 08 篇 逆运动学](08-inverse-kinematics-dls.md)——运动学只管「怎么动」，动力学管「要用多大力」。配套代码：[`code/rnea_demo.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/rnea_demo.py)，仅依赖 numpy/matplotlib，文中全部数字可用 `--plot` 复现。
 
 ## 直觉层
 
