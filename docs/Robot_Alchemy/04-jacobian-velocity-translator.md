@@ -215,6 +215,6 @@ def dls_step(J, v, lam):                                 # (1)
 - 下一篇（第 07 篇）：[正运动学——DH 参数与 PoE 两种建模](07-forward-kinematics-dh-poe.md)；第 08 篇：[逆运动学——数值迭代、DLS 与冗余零空间](08-inverse-kinematics-dls.md)
 - 配套代码：[`jacobian_demo.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/jacobian_demo.py)，仅依赖 numpy/matplotlib，`--plot` 出图
 
-**完整内容链接（多种逆解方案对比、边界压力测试与完整可用代码）**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
+**完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
 **完整版每周二更新**，订阅后第一时间推送。

@@ -140,7 +140,7 @@ MTBF 按时间算，适合连续运行型设备；机器人常按「件/次」�
 - 本专栏相关：[第 14 篇 复现成本](14-cost-of-reproducing-a-paper.md)（成本口径核查清单）、[第 09 篇 sim2real](09-rl-humanoid-sim2real.md)（长尾失败样本为何难采）、[第 02 篇 人形机器人 2026](02-humanoid-2026-state.md)（工时账单视角）
 - 配套代码：[`deployment_metrics.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/deployment_metrics.py)，`python3 deployment_metrics.py --plot` 复现全部数字与两张图
 
-**完整内容链接（含相关性失效的马尔可夫可靠性模型、五种部署验收口径的实测对比与选型理由、完整可用核算脚本）**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
+**完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
 **完整版每周二更新**，订阅后第一时间推送。
 

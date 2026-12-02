@@ -93,6 +93,6 @@ keywords: "机器人平衡,支撑多边形,ZMP,零力矩点,质心投影,踝策�
 - 本专栏相关：[第 09 篇 RL sim2real](09-rl-humanoid-sim2real.md)（延迟/执行器 gap）、[第 10 篇 刚体动力学](10-rigid-body-dynamics-rnea.md)（力矩从哪来）、[第 08 篇 逆运动学](08-inverse-kinematics-dls.md)（落脚点怎么变成关节角）
 - 配图：`figs/fig12-01-balance-strategies.png`（右图曲线为机理示意，非实测数据）
 
-**完整内容链接（踝/髋/跨步三策略的力学推导、ZMP 与摩擦锥的严格关系、一个可跑的平衡反射仿真与完整可用代码）**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
+**完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
 **完整版每周二更新**，订阅后第一时间推送。

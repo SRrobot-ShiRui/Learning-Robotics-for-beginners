@@ -149,7 +149,7 @@ EKF 在「全状态」上线性化，状态本身若处在流形上（姿态、�
 - 本专栏前置：[第 15 篇 IMU 漂移](15-why-robots-drift-without-vision.md)（为什么纯积分必然发散）、[第 04 篇 雅可比](04-jacobian-velocity-translator.md)（雅可比就是 EKF 里那个 `H`）、[第 01 篇 SE(3)](01-se3-pose-representation.md)（姿态为什么要流形）
 - 配套代码：[`kalman_geometry.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/kalman_geometry.py)，`python3 kalman_geometry.py --plot` 复现全部数字与三张图
 
-**完整内容链接（误差状态 ESKF / IEKF 完整推导、四种滤波实现方式的实测对比与选型理由、可观测性分析与完整可用代码）**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
+**完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
 **完整版每周二更新**，订阅后第一时间推送。
 

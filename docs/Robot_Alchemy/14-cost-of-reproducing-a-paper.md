@@ -135,7 +135,7 @@ def cost_breakdown(p, gpu_price=None, data_scale=1.0, robot_scale=1.0):
 - 下一篇（第 15 篇）：机器人为什么闭着眼走两步就歪——从 IMU 漂移说起
 - 配套代码：[`repro_cost.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/repro_cost.py)，`python3 repro_cost.py --plot` 复现全部数字与两张图
 
-**完整内容链接（含算力/数据/人力/真机/隐性的完整核算表、四种预算压缩方案实测对比与选型理由、按会议 Checklist 整理的复现核对清单与完整可用代码）**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
+**完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
 **完整版每周二更新**，订阅后第一时间推送。
 

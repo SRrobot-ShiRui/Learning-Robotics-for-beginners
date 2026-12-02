@@ -135,7 +135,7 @@ if (k + 1) % OBS_EVERY == 0:                     # (9)
 - 本专栏前置：[第 15 篇 IMU 漂移](15-why-robots-drift-without-vision.md)（纯积分为何按 `t²` 发散）、[第 16 篇 卡尔曼滤波几何](16-kalman-filter-geometry.md)（增益与协方差）、[第 13 篇 接触力学](13-contact-mechanics-friction-cone.md)（足端接触为什么不确定）
 - 配套代码：[`localization_loop.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/localization_loop.py)，`python3 localization_loop.py --plot` 复现全部数字与两张图
 
-**完整内容链接（因子图与滑窗优化的完整推导、四种定位融合方案的实测对比与选型理由、观测中断降级策略与完整可用代码）**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
+**完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
 **完整版每周二更新**，订阅后第一时间推送。
 

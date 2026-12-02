@@ -78,6 +78,6 @@ description: "灵巧手为什么这么难：22 个自由度换不来一双会拧
 - 本系列第 12 篇（预告）：《触觉传感器：让机器人摸出这是鸡蛋还是石头》
 - 来源：[量子位：魔幻灵巧手](https://www.pconline.com.cn/focus/2179/21797619.html) · [东吴证券：2026 灵巧手行业报告](https://www.sgpjbg.com/info/7f5af9a7abea77c66ca6f7e22893971e.html) · [m8.com：灵巧手执行器产业链](https://m8.com.cn/article/dexterous-hand-actuator-2026)
 
-**完整内容链接（三大传动路线详细对比、17 家厂商参数横评、BOM 拆解明细）**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
+**完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
 **完整版每周二更新**，订阅后第一时间推送。

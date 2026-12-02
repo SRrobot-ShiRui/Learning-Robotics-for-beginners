@@ -187,6 +187,6 @@ def rnea(q, qd, qdd, with_gravity=True):                       # (1)
 - 下一篇（第 11 篇）：世界模型进机器人——是「预测未来」还是「换个说法做规划」
 - 配套代码：[`rnea_demo.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/rnea_demo.py)，`python3 rnea_demo.py --plot` 可复现全部数字与三张图
 
-**完整内容链接（三维空间向量版 RNEA 全程推导、CRBA 组装质量矩阵、自适应参数辨识的完整可用代码）**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
+**完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
 **完整版每周二更新**，订阅后第一时间推送。

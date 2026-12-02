@@ -127,7 +127,7 @@ def dead_reckon(a_meas, dt=DT, x0=0.0, v0=0.0):                # (1)
 - 配图：`fig15-01-imu-drift.png`、`fig15-02-bias-sweep.png`（全部数据由脚本实跑生成）
 - 配套代码：[`imu_drift.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/imu_drift.py)，`python3 imu_drift.py --plot` 复现全部数字与两张图
 
-**完整内容链接（误差状态卡尔曼滤波 ESKF 完整推导、四种融合方案实测对比与选型理由、IMU+编码器航迹推算完整可用代码）**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
+**完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
 **完整版每周二更新**，订阅后第一时间推送。
 

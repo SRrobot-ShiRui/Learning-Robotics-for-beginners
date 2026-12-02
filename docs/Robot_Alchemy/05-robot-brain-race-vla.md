@@ -84,6 +84,6 @@ Figure 的赌注是闭环：自研硬件 + 自研模型 + BMW 工厂的部署数
 - 本系列第 08 篇（预告）：《世界模型与 sim-to-real》：仿真里 100% 的机器人，到了仓库只有 30%
 - 来源：[Embodied Wire 模型对比表](https://embodiedwire.com/robot-foundation-models-compared) · [Humanoid Robots UK 三强分析](https://humanoidrobotsuk.com/insights/robot-ai-model-race) · [硅基参考：VLA 架构与出货数据](https://www.guijicankao.com/posts/vla-arch-humanoid-2026h1-shipment) · [DAMO 开发者矩阵：VLA 技术综述](https://damodev.csdn.net/6aa6ef0a61de6467390ef87c.html)
 
-**完整内容链接（三大模型逐维度对比、架构拆解与选型决策树）**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
+**完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
 **完整版每周二更新**，订阅后第一时间推送。

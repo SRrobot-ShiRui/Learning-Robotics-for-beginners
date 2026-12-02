@@ -170,6 +170,6 @@ def fk_poe(q):                                           # (11)
 - 下一篇（第 08 篇）：逆运动学——数值 IK、阻尼最小二乘与冗余自由度的零空间
 - 配套代码：[`fk_demo.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/fk_demo.py)，仅依赖 numpy/matplotlib，`--plot` 出图
 
-**完整内容链接（DH 完整四参数推导、PoE 指数闭式解全程推导与完整可用代码）**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
+**完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
 **完整版每周二更新**，订阅后第一时间推送。

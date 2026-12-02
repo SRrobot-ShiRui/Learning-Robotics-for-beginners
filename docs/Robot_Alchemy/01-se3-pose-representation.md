@@ -146,8 +146,6 @@ def exp_se3(xi):                             # (1)
 
 **为什么这样写**：两个约束决定了当前实现——(a) **零重依赖**：只靠 numpy，读者 clone 即跑；(b) **教学透明**：每一步都能对应到公式，出问题可以逐行查。下面会看到，生产环境中你多半不该自己写它。
 
-> **多种实现方案的对比分析**（Rodrigues 闭式解 vs 泰勒级数 vs `scipy.linalg.expm` vs `scipy.Rotation`，含实测误差/耗时/依赖四列对比表、每种写法的优缺点与最终选型理由）收录在 [CSDN 完整版](https://blog.csdn.net/2301_81238088/category_13220213.html)，此处不展开。
-
 ## 工程视角
 
 - **ROS / tf2** 里每一个坐标变换就是一个 `SE(3)`。你调过的"机械臂到位但姿态歪 10°"，多半是左乘右乘用反了，或者欧拉角顺序（ZYX 还是 XYZ）和对方约定不一致。
@@ -175,6 +173,6 @@ def exp_se3(xi):                             # (1)
 - 下一篇（第 3 篇）：李群与李代数——扰动模型为什么用右扰动
 - 配套代码：[`se3_demo.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/se3_demo.py)，仅依赖 numpy/scipy，`--plot` 出图
 
-**完整内容链接（完整可用代码）**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
+**完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
 **完整版每周二更新**，订阅后第一时间推送。

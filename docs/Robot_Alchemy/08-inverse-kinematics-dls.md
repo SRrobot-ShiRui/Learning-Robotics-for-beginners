@@ -147,6 +147,6 @@ def ik(q0, target, L, lam=0.0, iters=200, tol=1e-6):     # (1)
 - 下一篇（第 09 篇）：强化学习做人形运动控制——从仿真到真机的 gap 清单
 - 配套代码：[`ik_demo.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/ik_demo.py)，仅依赖 numpy/matplotlib，`--plot` 出图
 
-**完整内容链接（自适应阻尼实现、零空间任务叠加完整代码、多目标 IK 稳定性压测）**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
+**完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
 **完整版每周二更新**，订阅后第一时间推送。
