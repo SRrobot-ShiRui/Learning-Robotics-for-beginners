@@ -37,6 +37,9 @@ description: "机器人学知识目录：覆盖 SE(3) 位姿、运动学、动�
 | 19 | [因子图与滑窗优化：VIO/SLAM 为什么最终都收敛到这张图](19-factor-graph-and-sliding-window.md) | 理论 |
 | 20 | [数据飞轮的数学：为什么「再采 10 倍数据」有时只是浪费](20-data-flywheel-math.md) | 前沿 |
 | 21 | [机器人为什么必须「边走边忘」](21-why-robots-must-forget.md) | 爆款加更 |
+| 22 | [全身控制 WBC：十几个任务和一个方程，怎么在 1 毫秒里算出折中动作](22-wbc-constraint-stacking.md) | 理论 |
+| 23 | [VLA 一次吐多少步动作：一张算力与陈旧的延迟账单](23-vla-action-tokens-latency.md) | 前沿 |
+| 24 | [看得见却抓不准：手眼标定里那 0.7°，怎么变成 5 毫米](24-hand-eye-calibration-error.md) | 爆款加更 |
 
 ## 订阅
 

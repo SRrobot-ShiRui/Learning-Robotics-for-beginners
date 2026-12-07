@@ -461,6 +461,9 @@ nav:
   - "19 factor graph and sliding window": "Robot_Alchemy/19-factor-graph-and-sliding-window.md"
   - "20 data flywheel math": "Robot_Alchemy/20-data-flywheel-math.md"
   - "21 why robots must forget": "Robot_Alchemy/21-why-robots-must-forget.md"
+  - "22 wbc constraint stacking": "Robot_Alchemy/22-wbc-constraint-stacking.md"
+  - "23 vla action tokens latency": "Robot_Alchemy/23-vla-action-tokens-latency.md"
+  - "24 hand eye calibration error": "Robot_Alchemy/24-hand-eye-calibration-error.md"
 
 theme:
   name: material

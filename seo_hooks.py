@@ -17,6 +17,8 @@ v4.1（2026-11-23）：摘要规范升级——description 与开头导读块只
 v4.2（2026-11-30）：摘要规范 v2——全站免费版（含开头导读块）清理栏目定位语 /
   系列主线编号 / 类型自述 / 埋钩子预告等本文以外文字；分镜脚本等交付元信息
   在免费版全文零容忍；标题/日期/关键词映射补 19/20/21。
+
+v4.3（2026-12-07）：标题/日期/关键词映射补 22/23/24（M6 控制与规划起步）。
 """
 import json
 import re
@@ -45,6 +47,9 @@ PUBLISH_DATES = {
     "19-factor-graph-and-sliding-window": "2026-11-30",
     "20-data-flywheel-math": "2026-11-30",
     "21-why-robots-must-forget": "2026-11-30",
+    "22-wbc-constraint-stacking": "2026-12-07",
+    "23-vla-action-tokens-latency": "2026-12-07",
+    "24-hand-eye-calibration-error": "2026-12-07",
 }
 
 DEFAULT_KEYWORDS = (
@@ -53,7 +58,10 @@ DEFAULT_KEYWORDS = (
     "人形机器人,具身智能,世界模型,VLA,sim2real,平衡控制,"
     "卡尔曼滤波,EKF,误差状态卡尔曼滤波,ESKF,因子图,滑窗优化,里程计,定位,部署判据,可靠性,"
     "Schur补,边缘化,FEJ,回环检测,位姿图,稀疏矩阵,高斯牛顿,GTSAM,"
-    "数据飞轮,学习曲线,边际收益递减,数据多样性,缩放定律,采集成本,预算分配"
+    "数据飞轮,学习曲线,边际收益递减,数据多样性,缩放定律,采集成本,预算分配,"
+    "全身控制,WBC,加权最小二乘,任务优先级,关节限幅,主动集,二次规划,实时控制,算力预算,"
+    "动作token,action chunk,推理延迟,算力占用,自回归解码,陈旧动作,抓取成功率,"
+    "手眼标定,AX=XB,eye-in-hand,四元数,SVD,最小二乘,误差传播,可辨识性,抓取精度"
 )
 
 SECTION_NAME = "机器人炼金术"
@@ -84,6 +92,9 @@ ARTICLE_TITLES = {
     "19-factor-graph-and-sliding-window": "因子图与滑窗优化：VIO/SLAM 为什么最终都收敛到这张图",
     "20-data-flywheel-math": "数据飞轮的数学：为什么「再采 10 倍数据」有时只是浪费",
     "21-why-robots-must-forget": "机器人为什么必须「边走边忘」：记得越全，反而越容易走丢",
+    "22-wbc-constraint-stacking": "全身控制 WBC：十几个任务和一个方程，怎么在 1 毫秒里算出折中动作",
+    "23-vla-action-tokens-latency": "VLA 一次吐多少步动作：一张算力与陈旧的延迟账单",
+    "24-hand-eye-calibration-error": "看得见却抓不准：手眼标定里那 0.7°，怎么变成 5 毫米",
 }
 
 LEVEL_MAP = {"入门": "Beginner", "进阶": "Intermediate", "硬核": "Expert"}

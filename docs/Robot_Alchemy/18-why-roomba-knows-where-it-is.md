@@ -130,7 +130,7 @@ if (k + 1) % OBS_EVERY == 0:                     # (9)
 
 ## 延伸阅读
 
-- 教材：Thrun, Burgard & Fox, *Probabilistic Robotics* 第 7~10 章（定位与地图构建）；Barfoot, *State Estimation for Robotics*（因子图与滑窗）
+- 教材：Thrun, Burgard & Fox, *Probabilistic Robotics* 第 7～10 章（定位与地图构建）；Barfoot, *State Estimation for Robotics*（因子图与滑窗）
 - 工具：GTSAM / g2o（因子图优化）、ROS `robot_localization`（EKF/UKF 融合）、Cartographer（回环与子图匹配）
 - 本专栏前置：[第 15 篇 IMU 漂移](15-why-robots-drift-without-vision.md)（纯积分为何按 `t²` 发散）、[第 16 篇 卡尔曼滤波几何](16-kalman-filter-geometry.md)（增益与协方差）、[第 13 篇 接触力学](13-contact-mechanics-friction-cone.md)（足端接触为什么不确定）
 - 配套代码：[`localization_loop.py`](https://github.com/SRrobot-ShiRui/Learning-Robotics-for-beginners/blob/main/code/localization_loop.py)，`python3 localization_loop.py --plot` 复现全部数字与两张图
