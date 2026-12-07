@@ -106,12 +106,17 @@ MAKER_PUBLISH_DATES = {
     "02-circuit-basics": "2026-12-08",
     "03-hello-actuator": "2026-12-08",
     "04-chassis-mechanics": "2026-12-08",
+    "05-motion-control": "2026-12-08",
+    "06-remote-control": "2026-12-08",
+    "07-obstacle-avoidance": "2026-12-08",
 }
 
 MAKER_DEFAULT_KEYWORDS = (
     "从零造机器人,创客教程,ESP32,Arduino,呼吸灯,PWM,LEDC,占空比,gamma校正,"
     "查表法LUT,面包板,物料清单,BOM,最小可动系统,闪烁融合,3D打印,舵机,电机,"
     "TB6612,循迹,避障,PID,IMU,视觉识别,SLAM,机械臂,爪子,眼手标定,"
+    "运动控制,逆运动学,画圆,里程计,串口指令,遥控,虚拟摇杆,WebSocket,蓝牙,通信延迟,"
+    "超声波,HC-SR04,红外测距,中值滤波,状态机,脱困,声速,"
     "语音唤醒,TTS,MQTT,Home Assistant,大模型问答,端侧AI,群体智能,双足ZMP,"
     "产品化,PCB,OTA,故障排除"
 )
@@ -121,6 +126,9 @@ MAKER_ARTICLE_TITLES = {
     "02-circuit-basics": "电路基本功：电源、面包板与万用表，让电路不出事的四条铁律",
     "03-hello-actuator": "Hello Actuator：电机与舵机点兵，让机器人动起来的两种执行器",
     "04-chassis-mechanics": "机械结构：从图纸到能跑的底盘，差速三轮的三个公式",
+    "05-motion-control": "运动控制：前进转弯画圆，把指令翻译成左右轮速",
+    "06-remote-control": "远程操控：手机网页手柄与蓝牙，手指坐标怎么变成小车动作",
+    "07-obstacle-avoidance": "避障：超声波加红外不撞墙，中值滤波与状态机的第一堂感知课",
 }
 
 # ============================================================

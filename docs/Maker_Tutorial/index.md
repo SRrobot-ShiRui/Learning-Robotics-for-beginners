@@ -20,8 +20,11 @@ description: "从零造机器人创客教程目录：覆盖 ESP32 入门、电�
 | 02 | [电路基本功：电源、面包板与万用表](02-circuit-basics.md) | 地基 |
 | 03 | [Hello Actuator：电机与舵机点兵](03-hello-actuator.md) | 地基 |
 | 04 | [机械结构：从图纸到能跑的底盘](04-chassis-mechanics.md) | 本体 |
+| 05 | [运动控制：前进转弯画圆](05-motion-control.md) | 本体 |
+| 06 | [远程操控：手机网页手柄与蓝牙](06-remote-control.md) | 本体 |
+| 07 | [避障：超声波加红外不撞墙](07-obstacle-avoidance.md) | 感知 |
 
-> 后续篇目（05 运动控制 / 06 远程操控 / 07 避障 / 08 循迹 PID……）将按周更新。
+> 后续篇目（08 循迹 PID / 09 姿态感知 IMU / 10 摄像头视觉……）将按周更新。
 
 ## 订阅
 
