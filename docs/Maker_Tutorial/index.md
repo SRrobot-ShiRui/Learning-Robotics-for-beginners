@@ -23,8 +23,11 @@ description: "从零造机器人创客教程目录：覆盖 ESP32 入门、电�
 | 05 | [运动控制：前进转弯画圆](05-motion-control.md) | 本体 |
 | 06 | [远程操控：手机网页手柄与蓝牙](06-remote-control.md) | 本体 |
 | 07 | [避障：超声波加红外不撞墙](07-obstacle-avoidance.md) | 感知 |
+| 08 | [循迹与测速：PID 入门](08-pid-line-following.md) | 控制 |
+| 09 | [姿态感知：IMU 与不翻车](09-imu-attitude.md) | 感知 |
+| 10 | [看得见：摄像头与图像识别](10-camera-vision.md) | 智能 |
 
-> 后续篇目（08 循迹 PID / 09 姿态感知 IMU / 10 摄像头视觉……）将按周更新。
+> 后续篇目（11 SLAM 建图定位 / 12 模块化接口 / 13 机械臂……）将按周更新。
 
 ## 订阅
 

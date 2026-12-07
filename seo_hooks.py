@@ -109,6 +109,9 @@ MAKER_PUBLISH_DATES = {
     "05-motion-control": "2026-12-08",
     "06-remote-control": "2026-12-08",
     "07-obstacle-avoidance": "2026-12-08",
+    "08-pid-line-following": "2026-12-08",
+    "09-imu-attitude": "2026-12-08",
+    "10-camera-vision": "2026-12-08",
 }
 
 MAKER_DEFAULT_KEYWORDS = (
@@ -117,6 +120,9 @@ MAKER_DEFAULT_KEYWORDS = (
     "TB6612,循迹,避障,PID,IMU,视觉识别,SLAM,机械臂,爪子,眼手标定,"
     "运动控制,逆运动学,画圆,里程计,串口指令,遥控,虚拟摇杆,WebSocket,蓝牙,通信延迟,"
     "超声波,HC-SR04,红外测距,中值滤波,状态机,脱困,声速,"
+    "比例积分微分,Kp,Ki,Kd,稳态误差,过冲,积分限幅,抗饱和,整定,"
+    "MPU6050,倾角,加速度计,陀螺仪,零偏,互补滤波,漂移,四元数,"
+    "摄像头,颜色识别,HSV,色相,饱和度,连通域,质心,追球,光照鲁棒,OpenMV,"
     "语音唤醒,TTS,MQTT,Home Assistant,大模型问答,端侧AI,群体智能,双足ZMP,"
     "产品化,PCB,OTA,故障排除"
 )
@@ -129,6 +135,9 @@ MAKER_ARTICLE_TITLES = {
     "05-motion-control": "运动控制：前进转弯画圆，把指令翻译成左右轮速",
     "06-remote-control": "远程操控：手机网页手柄与蓝牙，手指坐标怎么变成小车动作",
     "07-obstacle-avoidance": "避障：超声波加红外不撞墙，中值滤波与状态机的第一堂感知课",
+    "08-pid-line-following": "循迹与测速：PID 入门，Kp/Ki/Kd 三个参数各自管什么",
+    "09-imu-attitude": "姿态感知：IMU 与不翻车，加速度计陀螺仪互补滤波取长补短",
+    "10-camera-vision": "看得见：摄像头与图像识别，用 HSV 颜色阈值追球",
 }
 
 # ============================================================
