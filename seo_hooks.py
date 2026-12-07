@@ -103,6 +103,9 @@ ARTICLE_TITLES = {
 # ============================================================
 MAKER_PUBLISH_DATES = {
     "01-getting-started": "2026-12-08",
+    "02-circuit-basics": "2026-12-08",
+    "03-hello-actuator": "2026-12-08",
+    "04-chassis-mechanics": "2026-12-08",
 }
 
 MAKER_DEFAULT_KEYWORDS = (
@@ -115,6 +118,9 @@ MAKER_DEFAULT_KEYWORDS = (
 
 MAKER_ARTICLE_TITLES = {
     "01-getting-started": "开工准备：工具、物料与最小可动系统，用一块 ESP32 打通第一条指令链路",
+    "02-circuit-basics": "电路基本功：电源、面包板与万用表，让电路不出事的四条铁律",
+    "03-hello-actuator": "Hello Actuator：电机与舵机点兵，让机器人动起来的两种执行器",
+    "04-chassis-mechanics": "机械结构：从图纸到能跑的底盘，差速三轮的三个公式",
 }
 
 # ============================================================
