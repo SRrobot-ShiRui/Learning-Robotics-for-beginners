@@ -19,12 +19,19 @@ v4.2（2026-11-30）：摘要规范 v2——全站免费版（含开头导读块
   在免费版全文零容忍；标题/日期/关键词映射补 19/20/21。
 
 v4.3（2026-12-07）：标题/日期/关键词映射补 22/23/24（M6 控制与规划起步）。
+
+v5（2026-12-08）：多栏目注册表——从单栏目硬编码改为 SECTIONS 字典驱动，
+  新增 Maker_Tutorial（从零造机器人·创客教程）栏目；文章页/栏目页/llms.txt
+  全部按栏目名动态取 name / url_suffix / 标题 / 日期 / 关键词，两个栏目互不干扰；
+  互链 mentions 支持跨栏目（理论↔实战），llms.txt 分栏目输出目录。
 """
 import json
 import re
 from pathlib import Path
 
-# 文章页发布日期（用于 TechArticle.datePublished / ItemList 排序）
+# ============================================================
+# 机器人炼金术（理论栏目）
+# ============================================================
 PUBLISH_DATES = {
     "01-se3-pose-representation": "2026-10-23",
     "02-humanoid-2026-state": "2026-10-23",
@@ -64,12 +71,6 @@ DEFAULT_KEYWORDS = (
     "手眼标定,AX=XB,eye-in-hand,四元数,SVD,最小二乘,误差传播,可辨识性,抓取精度"
 )
 
-SECTION_NAME = "机器人炼金术"
-SECTION_URL_SUFFIX = "/Robot_Alchemy/"
-CSDN_URL = "https://blog.csdn.net/2301_81238088/category_13220213.html"
-
-# 文章中文标题（源 Markdown 未写 h1，MkDocs 会用 nav 英文名当 <title>；
-# 这里统一映射为中文，用于 <title> / TechArticle.headline / ItemList / llms.txt）
 ARTICLE_TITLES = {
     "01-se3-pose-representation": "机器人的「位置」到底是什么：从旋转矩阵到 SE(3)",
     "02-humanoid-2026-state": "2026 年的人形机器人：从「演示视频」到「工时账单」",
@@ -96,6 +97,52 @@ ARTICLE_TITLES = {
     "23-vla-action-tokens-latency": "VLA 一次吐多少步动作：一张算力与陈旧的延迟账单",
     "24-hand-eye-calibration-error": "看得见却抓不准：手眼标定里那 0.7°，怎么变成 5 毫米",
 }
+
+# ============================================================
+# 从零造机器人·创客教程（实战栏目，v5 新增）
+# ============================================================
+MAKER_PUBLISH_DATES = {
+    "01-getting-started": "2026-12-08",
+}
+
+MAKER_DEFAULT_KEYWORDS = (
+    "从零造机器人,创客教程,ESP32,Arduino,呼吸灯,PWM,LEDC,占空比,gamma校正,"
+    "查表法LUT,面包板,物料清单,BOM,最小可动系统,闪烁融合,3D打印,舵机,电机,"
+    "TB6612,循迹,避障,PID,IMU,视觉识别,SLAM,机械臂,爪子,眼手标定,"
+    "语音唤醒,TTS,MQTT,Home Assistant,大模型问答,端侧AI,群体智能,双足ZMP,"
+    "产品化,PCB,OTA,故障排除"
+)
+
+MAKER_ARTICLE_TITLES = {
+    "01-getting-started": "开工准备：工具、物料与最小可动系统，用一块 ESP32 打通第一条指令链路",
+}
+
+# ============================================================
+# 多栏目注册表（v5）：栏目名 -> 配置
+# ============================================================
+SECTIONS = {
+    "Robot_Alchemy": {
+        "name": "机器人炼金术",
+        "short": "Robot Alchemy",
+        "url_suffix": "/Robot_Alchemy/",
+        "dates": PUBLISH_DATES,
+        "titles": ARTICLE_TITLES,
+        "keywords": DEFAULT_KEYWORDS,
+    },
+    "Maker_Tutorial": {
+        "name": "从零造机器人·创客教程",
+        "short": "Maker Tutorial",
+        "url_suffix": "/Maker_Tutorial/",
+        "dates": MAKER_PUBLISH_DATES,
+        "titles": MAKER_ARTICLE_TITLES,
+        "keywords": MAKER_DEFAULT_KEYWORDS,
+    },
+}
+
+# 兼容旧代码引用（保留为默认栏目）
+SECTION_NAME = SECTIONS["Robot_Alchemy"]["name"]
+SECTION_URL_SUFFIX = SECTIONS["Robot_Alchemy"]["url_suffix"]
+CSDN_URL = "https://blog.csdn.net/2301_81238088/category_13220213.html"
 
 LEVEL_MAP = {"入门": "Beginner", "进阶": "Intermediate", "硬核": "Expert"}
 
@@ -155,41 +202,60 @@ def _word_count(md_text: str) -> int:
     return cn + en
 
 
+def _find_section(slug: str):
+    """根据 slug 找它所属的栏目配置（用于跨栏目互链 mentions）。"""
+    for sec, cfg in SECTIONS.items():
+        if slug in cfg["dates"]:
+            return sec, cfg
+    return None, None
+
+
 def _mentions(md_text: str, site_url: str, self_slug: str) -> list:
-    """从正文的 (NN-slug.md) 内链解析出关联文章，形成 mentions 知识图谱。"""
+    """从正文的 (NN-slug.md) 内链解析出关联文章，形成 mentions 知识图谱。
+    v5：支持跨栏目——slug 属于哪个栏目就用哪个栏目的 name / url_suffix。"""
     slugs = re.findall(r"\]\((\d{2}-[a-z0-9-]+)\.md\)", md_text)
     out, seen = [], set()
     for slug in slugs:
-        if slug == self_slug or slug in seen or slug not in PUBLISH_DATES:
+        if slug == self_slug or slug in seen:
+            continue
+        sec, cfg = _find_section(slug)
+        if not cfg:
             continue
         seen.add(slug)
         out.append({"@type": "TechArticle",
-                    "name": f"机器人炼金术 {slug[:2]}",
-                    "url": f"{site_url}{SECTION_URL_SUFFIX}{slug}/"})
+                    "name": f"{cfg['name']} {slug[:2]}",
+                    "url": f"{site_url}{cfg['url_suffix']}{slug}/"})
     return out[:12]
 
 
-def _collect_articles(docs_dir: Path, site_url: str) -> list:
-    """扫描 docs/Robot_Alchemy/ 生成全站文章清单（供 ItemList 与 llms.txt 使用）。"""
-    out = []
-    for md in sorted((docs_dir / "Robot_Alchemy").glob("??-*.md")):
-        text = md.read_text(encoding="utf-8")
-        fm = _front_matter(text)
-        m = re.search(r"^#\s+(.+)$", text, re.M)
-        title = ARTICLE_TITLES.get(md.stem) or (m.group(1).strip() if m else md.stem)
-        out.append({
-            "slug": md.stem,
-            "title": title,
-            "desc": fm.get("description") or "",
-            "date": PUBLISH_DATES.get(md.stem, ""),
-            "url": f"{site_url}{SECTION_URL_SUFFIX}{md.stem}/",
-        })
-    return out
+def _collect_articles(docs_dir: Path, site_url: str) -> dict:
+    """v5：扫描所有栏目目录，返回 {栏目名: [文章清单]}（供 ItemList 与 llms.txt 使用）。"""
+    result = {}
+    for sec, cfg in SECTIONS.items():
+        out = []
+        sec_dir = docs_dir / sec
+        if not sec_dir.exists():
+            result[sec] = out
+            continue
+        for md in sorted(sec_dir.glob("??-*.md")):
+            text = md.read_text(encoding="utf-8")
+            fm = _front_matter(text)
+            m = re.search(r"^#\s+(.+)$", text, re.M)
+            title = cfg["titles"].get(md.stem) or (m.group(1).strip() if m else md.stem)
+            out.append({
+                "slug": md.stem,
+                "title": title,
+                "desc": fm.get("description") or "",
+                "date": cfg["dates"].get(md.stem, ""),
+                "url": f"{site_url}{cfg['url_suffix']}{md.stem}/",
+            })
+        result[sec] = out
+    return result
 
 
 def _write_llms_txt(base: Path, site_name: str, site_desc: str, site_url: str,
-                    articles: list):
-    """llms.txt：给生成式引擎看的站点级摘要（GEO）。"""
+                    articles: dict):
+    """llms.txt：给生成式引擎看的站点级摘要（GEO）。v5：分栏目输出目录。"""
     lines = [
         f"# {site_name}",
         "",
@@ -197,23 +263,27 @@ def _write_llms_txt(base: Path, site_name: str, site_desc: str, site_url: str,
         "> 更新频率：每周一上线免费版，每周二更新 CSDN 付费完整版。",
         f"> 免费版站点：{site_url}/",
         f"> 付费完整版（CSDN 专栏）：{CSDN_URL}",
-        "> 内容定位：机器人学数学、代码、机械、物理与前沿解读的原创中文教程；",
+        "> 内容定位：机器人学数学、代码、机械、物理的系统教程，以及从零造机器人的创客实战教程；",
         "> 理论篇均含可运行 Python 代码、逐句解释与真实数据配图，文章内数字与代码输出逐一对齐。",
         "",
-        f"## {SECTION_NAME}（Robot Alchemy）全站目录",
-        "",
-        "按依赖顺序阅读；全部文章均含「一句话结论」与「常见问题（FAQ）」区块。",
-        "",
     ]
-    for a in articles:
-        lines.append(f"- [{a['title']}]({a['url']})：{a['desc']}")
+    for sec, cfg in SECTIONS.items():
+        arts = articles.get(sec, [])
+        lines += [
+            f"## {cfg['name']}（{cfg['short']}）全站目录",
+            "",
+            f"共 {len(arts)} 篇；全部文章均含「一句话结论」与「常见问题（FAQ）」区块。",
+            "",
+        ]
+        for a in arts:
+            lines.append(f"- [{a['title']}]({a['url']})：{a['desc']}")
+        lines.append("")
     lines += [
-        "",
         "## 结构化数据说明",
         "",
         "- 全站：WebSite（含站内搜索 SearchAction）",
         "- 文章页：TechArticle（含 keywords / about / mentions / wordCount）、BreadcrumbList、FAQPage",
-        f"- 栏目页：CollectionPage + ItemList（{len(articles)} 篇清单）",
+        "- 栏目页：CollectionPage + ItemList（各栏目文章清单）",
         "- sitemap.xml 与 robots.txt 均已开放给主流搜索引擎与生成式引擎爬虫。",
         "",
         "## 引用建议",
@@ -237,15 +307,31 @@ def on_post_build(config, **kwargs):
     for html in base.rglob("index.html"):
         text = html.read_text(encoding="utf-8")
         rel = str(html.parent.relative_to(base))
-        slug = rel.split("/")[1] if rel.startswith("Robot_Alchemy/") else ""
+
+        # v5：判断当前页面属于哪个栏目（文章页 / 栏目页）
+        cur_sec = None
+        slug = ""
+        for sec in SECTIONS:
+            if rel == sec:
+                cur_sec = sec
+            elif rel.startswith(sec + "/"):
+                cur_sec = sec
+                slug = rel.split("/")[1]
+        cfg = SECTIONS.get(cur_sec)
+        sec_name = cfg["name"] if cfg else SECTION_NAME
+        sec_suffix = cfg["url_suffix"] if cfg else SECTION_URL_SUFFIX
+
         # 文章页 <title> 中文化：slug 型的英文 nav 名不利于搜索与 AI 摘取
-        if slug in ARTICLE_TITLES:
-            zh = ARTICLE_TITLES[slug]
+        if cfg and slug in cfg["titles"]:
+            zh = cfg["titles"][slug]
             text = re.sub(r"<title>[^<]*</title>",
-                          f"<title>{zh} - {SECTION_NAME} | {site_name}</title>",
+                          f"<title>{zh} - {sec_name} | {site_name}</title>",
                           text, count=1)
         m = re.search(r"<title>([^<]*)</title>", text)
-        title = ARTICLE_TITLES.get(slug) or (m.group(1) if m else site_name)
+        if cfg and slug in cfg["titles"]:
+            title = cfg["titles"][slug]
+        else:
+            title = m.group(1) if m else site_name
         m = re.search(r'<meta name="description" content="([^"]*)"', text)
         desc = m.group(1) if m else site_desc
         m = re.search(r'<link rel="canonical" href="([^"]*)"', text)
@@ -255,7 +341,7 @@ def on_post_build(config, **kwargs):
         md_text = md_path.read_text(encoding="utf-8") if md_path.exists() else ""
         fm = _front_matter(md_text) if md_text else {}
         page_desc = fm.get("description") or desc
-        page_kw = fm.get("keywords") or DEFAULT_KEYWORDS
+        page_kw = fm.get("keywords") or (cfg["keywords"] if cfg else DEFAULT_KEYWORDS)
 
         # ---- 1. OG / Twitter Card ----
         if "og:title" not in text:
@@ -292,10 +378,9 @@ def on_post_build(config, **kwargs):
                 },
             }))
 
-            is_article = rel.startswith("Robot_Alchemy") and rel != "Robot_Alchemy"
+            is_article = cfg is not None and slug != ""
             if is_article:
-                slug = rel.split("/")[1]
-                date = PUBLISH_DATES.get(slug)
+                date = cfg["dates"].get(slug)
                 if date:
                     about = [{"@type": "Thing", "name": k.strip()}
                              for k in page_kw.split(",") if k.strip()][:8]
@@ -310,7 +395,7 @@ def on_post_build(config, **kwargs):
                         "inLanguage": "zh-CN",
                         "keywords": page_kw,
                         "about": about,
-                        "articleSection": SECTION_NAME,
+                        "articleSection": sec_name,
                         "isAccessibleForFree": True,
                         "author": {"@type": "Organization",
                                    "name": "SRrobot 视睿机器人",
@@ -318,8 +403,8 @@ def on_post_build(config, **kwargs):
                         "publisher": {"@type": "Organization",
                                       "name": "SRrobot 视睿机器人"},
                         "isPartOf": {"@type": "Blog",
-                                     "name": SECTION_NAME,
-                                     "url": f"{site_url}{SECTION_URL_SUFFIX}"},
+                                     "name": sec_name,
+                                     "url": f"{site_url}{sec_suffix}"},
                     }
                     wc = _word_count(md_text)
                     if wc:
@@ -343,8 +428,8 @@ def on_post_build(config, **kwargs):
                         {"@type": "ListItem", "position": 1,
                          "name": "首页", "item": site_url + "/"},
                         {"@type": "ListItem", "position": 2,
-                         "name": SECTION_NAME,
-                         "item": f"{site_url}{SECTION_URL_SUFFIX}"},
+                         "name": sec_name,
+                         "item": f"{site_url}{sec_suffix}"},
                         {"@type": "ListItem", "position": 3,
                          "name": title, "item": url},
                     ],
@@ -365,23 +450,24 @@ def on_post_build(config, **kwargs):
                     n_faq += 1
 
             # 栏目页：CollectionPage + ItemList（GEO：让 AI 一次抓全目录）
-            if rel == "Robot_Alchemy":
+            if cfg is not None and rel == cur_sec:
+                arts = articles.get(cur_sec, [])
                 blocks.append(_jsonld({
                     "@context": "https://schema.org",
                     "@type": "CollectionPage",
-                    "name": f"{SECTION_NAME} · 目录",
+                    "name": f"{sec_name} · 目录",
                     "description": page_desc,
-                    "url": f"{site_url}{SECTION_URL_SUFFIX}",
+                    "url": f"{site_url}{sec_suffix}",
                     "inLanguage": "zh-CN",
                     "isPartOf": {"@type": "WebSite", "name": site_name,
                                  "url": site_url},
                     "mainEntity": {
                         "@type": "ItemList",
-                        "numberOfItems": len(articles),
+                        "numberOfItems": len(arts),
                         "itemListElement": [
                             {"@type": "ListItem", "position": i,
                              "name": a["title"], "url": a["url"]}
-                            for i, a in enumerate(articles, 1)
+                            for i, a in enumerate(arts, 1)
                         ],
                     },
                 }))
@@ -394,7 +480,8 @@ def on_post_build(config, **kwargs):
         html.write_text(text, encoding="utf-8")
 
     _write_llms_txt(base, site_name, site_desc, site_url, articles)
-    print(f"[seo_hooks v4] OG/Twitter -> {n_meta} pages, JSON-LD -> {n_json} pages, "
+    total_articles = sum(len(v) for v in articles.values())
+    print(f"[seo_hooks v5] OG/Twitter -> {n_meta} pages, JSON-LD -> {n_json} pages, "
           f"Breadcrumb -> {n_bread}, FAQPage -> {n_faq}, "
           f"CollectionPage -> {n_collection}, llms.txt -> 1 file "
-          f"({len(articles)} articles indexed)")
+          f"({total_articles} articles indexed across {len(SECTIONS)} sections)")
