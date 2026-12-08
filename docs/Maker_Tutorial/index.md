@@ -26,8 +26,11 @@ description: "从零造机器人创客教程目录：覆盖 ESP32 入门、电�
 | 08 | [循迹与测速：PID 入门](08-pid-line-following.md) | 控制 |
 | 09 | [姿态感知：IMU 与不翻车](09-imu-attitude.md) | 感知 |
 | 10 | [看得见：摄像头与图像识别](10-camera-vision.md) | 智能 |
+| 11 | [建图与定位：SLAM 入门](11-slam-localization.md) | 智能 |
+| 12 | [模块化接口设计（承上启下）](12-modular-interface.md) | 平台 |
+| 13 | [机械臂机械设计与装配](13-robot-arm-design.md) | 操作 |
 
-> 后续篇目（11 SLAM 建图定位 / 12 模块化接口 / 13 机械臂……）将按周更新。
+> 后续篇目（14 舵机驱动与示教 / 15 夹爪工程 / 16 机器视觉进阶……）将按周更新。
 
 ## 订阅
 

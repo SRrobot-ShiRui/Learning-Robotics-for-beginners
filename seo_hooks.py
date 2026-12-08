@@ -112,6 +112,9 @@ MAKER_PUBLISH_DATES = {
     "08-pid-line-following": "2026-12-08",
     "09-imu-attitude": "2026-12-08",
     "10-camera-vision": "2026-12-08",
+    "11-slam-localization": "2026-12-08",
+    "12-modular-interface": "2026-12-08",
+    "13-robot-arm-design": "2026-12-08",
 }
 
 MAKER_DEFAULT_KEYWORDS = (
@@ -123,6 +126,9 @@ MAKER_DEFAULT_KEYWORDS = (
     "比例积分微分,Kp,Ki,Kd,稳态误差,过冲,积分限幅,抗饱和,整定,"
     "MPU6050,倾角,加速度计,陀螺仪,零偏,互补滤波,漂移,四元数,"
     "摄像头,颜色识别,HSV,色相,饱和度,连通域,质心,追球,光照鲁棒,OpenMV,"
+    "粒子滤波,栅格地图,占据栅格,log-odds,回环检测,激光雷达,深度相机,micro-ROS,"
+    "模块化,接口设计,标准化,孔位,网格,M3,扩展槽位,堆叠,重心,可插拔,"
+    "自由度,关节扭矩,舵机选型,防倾覆,工作空间,大臂,小臂,装配,"
     "语音唤醒,TTS,MQTT,Home Assistant,大模型问答,端侧AI,群体智能,双足ZMP,"
     "产品化,PCB,OTA,故障排除"
 )
@@ -138,6 +144,9 @@ MAKER_ARTICLE_TITLES = {
     "08-pid-line-following": "循迹与测速：PID 入门，Kp/Ki/Kd 三个参数各自管什么",
     "09-imu-attitude": "姿态感知：IMU 与不翻车，加速度计陀螺仪互补滤波取长补短",
     "10-camera-vision": "看得见：摄像头与图像识别，用 HSV 颜色阈值追球",
+    "11-slam-localization": "建图与定位：SLAM 入门，粒子滤波与回环检测怎么让机器人认路",
+    "12-modular-interface": "模块化接口设计：承上启下，20mm 孔距与 6pin 接口的标准化",
+    "13-robot-arm-design": "机械臂机械设计与装配：自由度、关节扭矩与防倾覆三道算术题",
 }
 
 # ============================================================
