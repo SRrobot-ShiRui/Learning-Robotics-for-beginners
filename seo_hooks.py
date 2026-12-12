@@ -134,6 +134,9 @@ MAKER_PUBLISH_DATES = {
     "29-network-base": "2026-12-12",
     "30-llm-qa": "2026-12-12",
     "31-xiaozhi-assistant": "2026-12-12",
+    "32-cloud-remote": "2026-12-12",
+    "33-multimodal-butler": "2026-12-12",
+    "34-espnow-direct": "2026-12-12",
 }
 
 MAKER_DEFAULT_KEYWORDS = (
@@ -187,6 +190,9 @@ MAKER_ARTICLE_TITLES = {
     "29-network-base": "联网基座：稳定WiFi、HTTPS与设备身份，RSSI质量判断、断线缓存、HTTPS会话复用与设备鉴权，稳定在线断网无感",
     "30-llm-qa": "接入元宝：大模型语音问答，API鉴权与token额度、1980ms全链路、多轮上下文与流式SSE分段播报，问天气真的能答",
     "31-xiaozhi-assistant": "兼容小智AI音响：接入开源语音助手生态，刷固件与协议接入两条路、模式切换、麦克风冲突与协议兼容，既能抓取又能当音箱",
+    "32-cloud-remote": "云控家电+远程看家：云端指令450ms比局域网慢38倍、MJPEG两路高清占108%上行、语音留言40KB异步、内网穿透首选云中转，人在公司手机远程指挥",
+    "33-multimodal-butler": "多模态管家：语音+视觉+动作+云融合智能，语义分解600ms拆5步、视觉问答本地300ms对比云端900ms、情景剧本并行快2.4倍、全链路3925ms需调度降级，创客主线收官",
+    "34-espnow-direct": "ESP-NOW直连：不靠路由器也能对话，建链45ms比WiFi快27倍、点对点99.2%广播87%、250字节协议、室内10m丢包15%与MAC运行时绑定，群体智能开篇",
     "81-rtos-realtime": "机器人操作系统进阶：多进程与实时性，三任务拆分、三种 IPC 与双核调度把电机 100Hz 抖动压到 0.16ms",
 }
 
