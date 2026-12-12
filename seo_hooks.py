@@ -122,6 +122,9 @@ MAKER_PUBLISH_DATES = {
     "18-wheel-leg-base": "2026-12-10",
     "19-torso-skeleton": "2026-12-10",
     "81-rtos-realtime": "2026-12-10",
+    "20-skin-shell": "2026-12-12",
+    "21-eye-hand-calibration": "2026-12-12",
+    "22-autonomous-grasp": "2026-12-12",
 }
 
 MAKER_DEFAULT_KEYWORDS = (
@@ -163,6 +166,9 @@ MAKER_ARTICLE_TITLES = {
     "17-head-gimbal": "头部：让视觉模块长在脖子上，二自由度云台把视场撑到240°、重心配重与表情电流四笔账",
     "18-wheel-leg-base": "轮足底座：底盘伪装成腿，轮径越障、升降腿重心、悬挂预压与轮足模式切换",
     "19-torso-skeleton": "躯干与骨架：把头手脚身装成整体，铝型材主梁、分层布局与走线散热接地",
+    "20-skin-shell": "皮肤与外壳：3D打印外观件与涂装，分片降翘边、磁吸快拆、涂装耐磨与NFC换装",
+    "21-eye-hand-calibration": "眼手标定：让相机告诉手臂东西在哪，针孔模型、棋盘格四点法、眼在手与眼在外、镜头畸变校正",
+    "22-autonomous-grasp": "自主抓取：看见→定位→抓起来，抓取流水线、姿态规划、碰撞检测与失败重试把成功率拉到98.4%",
     "81-rtos-realtime": "机器人操作系统进阶：多进程与实时性，三任务拆分、三种 IPC 与双核调度把电机 100Hz 抖动压到 0.16ms",
 }
 
