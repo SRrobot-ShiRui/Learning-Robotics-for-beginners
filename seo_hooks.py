@@ -128,6 +128,9 @@ MAKER_PUBLISH_DATES = {
     "23-smart-grasp": "2026-12-12",
     "24-wakeup": "2026-12-12",
     "25-voice-command": "2026-12-12",
+    "26-smart-home": "2026-12-12",
+    "27-mqtt-home-assistant": "2026-12-12",
+    "28-tts-dialogue": "2026-12-12",
 }
 
 MAKER_DEFAULT_KEYWORDS = (
@@ -175,6 +178,9 @@ MAKER_ARTICLE_TITLES = {
     "23-smart-grasp": "升级之路：从能抓到聪明地抓，动态预测、堆叠逐层、未知物体GPD评分与力控防震荡",
     "24-wakeup": "会听：麦克风阵列与离线唤醒，INMP441数字麦、I2S三线、ESP-SR离线唤醒与双麦波束成形",
     "25-voice-command": "听得懂：语音识别与指令解析，三路线选型、动词+对象+参数指令表、方言与指令冲突应对",
+    "26-smart-home": "会控家电：红外学码发码+继电器控220V，38kHz NEC协议、光耦隔离与打火寿命，说开灯真的开灯",
+    "27-mqtt-home-assistant": "接入全屋智能：MQTT+Home Assistant，Broker发布订阅、分层Topic双向同步、传感器上报与断线重连",
+    "28-tts-dialogue": "会说：语音合成与多模态交互闭环，离线DFPlayer与在线TTS、PAM8403功放、750ms闭环与情景模式，管家阶段收官",
     "81-rtos-realtime": "机器人操作系统进阶：多进程与实时性，三任务拆分、三种 IPC 与双核调度把电机 100Hz 抖动压到 0.16ms",
 }
 
