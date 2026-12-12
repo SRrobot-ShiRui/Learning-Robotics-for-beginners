@@ -131,6 +131,9 @@ MAKER_PUBLISH_DATES = {
     "26-smart-home": "2026-12-12",
     "27-mqtt-home-assistant": "2026-12-12",
     "28-tts-dialogue": "2026-12-12",
+    "29-network-base": "2026-12-12",
+    "30-llm-qa": "2026-12-12",
+    "31-xiaozhi-assistant": "2026-12-12",
 }
 
 MAKER_DEFAULT_KEYWORDS = (
@@ -181,6 +184,9 @@ MAKER_ARTICLE_TITLES = {
     "26-smart-home": "会控家电：红外学码发码+继电器控220V，38kHz NEC协议、光耦隔离与打火寿命，说开灯真的开灯",
     "27-mqtt-home-assistant": "接入全屋智能：MQTT+Home Assistant，Broker发布订阅、分层Topic双向同步、传感器上报与断线重连",
     "28-tts-dialogue": "会说：语音合成与多模态交互闭环，离线DFPlayer与在线TTS、PAM8403功放、750ms闭环与情景模式，管家阶段收官",
+    "29-network-base": "联网基座：稳定WiFi、HTTPS与设备身份，RSSI质量判断、断线缓存、HTTPS会话复用与设备鉴权，稳定在线断网无感",
+    "30-llm-qa": "接入元宝：大模型语音问答，API鉴权与token额度、1980ms全链路、多轮上下文与流式SSE分段播报，问天气真的能答",
+    "31-xiaozhi-assistant": "兼容小智AI音响：接入开源语音助手生态，刷固件与协议接入两条路、模式切换、麦克风冲突与协议兼容，既能抓取又能当音箱",
     "81-rtos-realtime": "机器人操作系统进阶：多进程与实时性，三任务拆分、三种 IPC 与双核调度把电机 100Hz 抖动压到 0.16ms",
 }
 
