@@ -125,6 +125,9 @@ MAKER_PUBLISH_DATES = {
     "20-skin-shell": "2026-12-12",
     "21-eye-hand-calibration": "2026-12-12",
     "22-autonomous-grasp": "2026-12-12",
+    "23-smart-grasp": "2026-12-12",
+    "24-wakeup": "2026-12-12",
+    "25-voice-command": "2026-12-12",
 }
 
 MAKER_DEFAULT_KEYWORDS = (
@@ -169,6 +172,9 @@ MAKER_ARTICLE_TITLES = {
     "20-skin-shell": "皮肤与外壳：3D打印外观件与涂装，分片降翘边、磁吸快拆、涂装耐磨与NFC换装",
     "21-eye-hand-calibration": "眼手标定：让相机告诉手臂东西在哪，针孔模型、棋盘格四点法、眼在手与眼在外、镜头畸变校正",
     "22-autonomous-grasp": "自主抓取：看见→定位→抓起来，抓取流水线、姿态规划、碰撞检测与失败重试把成功率拉到98.4%",
+    "23-smart-grasp": "升级之路：从能抓到聪明地抓，动态预测、堆叠逐层、未知物体GPD评分与力控防震荡",
+    "24-wakeup": "会听：麦克风阵列与离线唤醒，INMP441数字麦、I2S三线、ESP-SR离线唤醒与双麦波束成形",
+    "25-voice-command": "听得懂：语音识别与指令解析，三路线选型、动词+对象+参数指令表、方言与指令冲突应对",
     "81-rtos-realtime": "机器人操作系统进阶：多进程与实时性，三任务拆分、三种 IPC 与双核调度把电机 100Hz 抖动压到 0.16ms",
 }
 
