@@ -137,6 +137,9 @@ MAKER_PUBLISH_DATES = {
     "32-cloud-remote": "2026-12-12",
     "33-multimodal-butler": "2026-12-12",
     "34-espnow-direct": "2026-12-12",
+    "35-lora-formation": "2026-12-13",
+    "36-hybrid-network": "2026-12-13",
+    "37-dual-robot-carry": "2026-12-13",
 }
 
 MAKER_DEFAULT_KEYWORDS = (
@@ -193,6 +196,9 @@ MAKER_ARTICLE_TITLES = {
     "32-cloud-remote": "云控家电+远程看家：云端指令450ms比局域网慢38倍、MJPEG两路高清占108%上行、语音留言40KB异步、内网穿透首选云中转，人在公司手机远程指挥",
     "33-multimodal-butler": "多模态管家：语音+视觉+动作+云融合智能，语义分解600ms拆5步、视觉问答本地300ms对比云端900ms、情景剧本并行快2.4倍、全链路3925ms需调度降级，创客主线收官",
     "34-espnow-direct": "ESP-NOW直连：不靠路由器也能对话，建链45ms比WiFi快27倍、点对点99.2%广播87%、250字节协议、室内10m丢包15%与MAC运行时绑定，群体智能开篇",
+    "35-lora-formation": "LoRa远距离编队：公里级协同，园区遮挡2484m是WiFi的93倍、500m处链路余量19.4dB、SF12发20B位置包1.18s队形误差0.89m、SF7到SF12速率差18倍传图要28分钟、天线贴金属距离缩到0.45倍，Leader广播Follower保持队形",
+    "36-hybrid-network": "混合组网：WiFi+ESP-NOW+LoRa三层，速率跨1万倍距离跨83倍、断链680ms切备链缓存256条不丢数、网关转发瓶颈在LoRa侧1183ms、WiFi占空比80%时ESP-NOW只剩200kbps、天线间距5cm隔离22dB，三层自动切换不断联",
+    "37-dual-robot-carry": "双机夹持：抬长杆搬箱子，双机负载1.70倍非2倍、起步差400ms撕裂96N而倒计时同步20ms只5N、力协调净拉扯4.7N降到0.6N降8倍、转弯加大半径降速50%撞物54%降到0%，协同抬起50cm木棍搬运5m",
     "81-rtos-realtime": "机器人操作系统进阶：多进程与实时性，三任务拆分、三种 IPC 与双核调度把电机 100Hz 抖动压到 0.16ms",
 }
 
