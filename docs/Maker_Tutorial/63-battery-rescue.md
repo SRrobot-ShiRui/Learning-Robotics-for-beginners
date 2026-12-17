@@ -30,7 +30,7 @@ level: 进阶
 | 二级预警 | 20% | 96min | 停止新任务，开始返航 |
 | 三级强制 | 10% | 108min | 强制返航，断掉非必要负载（摄像头/机械臂） |
 
-![图 1 预警阈值与返航成功率](figs/fig56-01-warning-return.png)
+![图 1 预警阈值与返航成功率](figs/nfig63-01-warning-return.png)
 
 *图 1：左为放电曲线与三级预警触发时刻；右为不同触发阈值下的返航成功率。*
 
@@ -63,7 +63,7 @@ level: 进阶
 | 记旧坐标 | 44% |
 | **离开时重记位置** | **93%** |
 
-![图 2 对接精度](figs/fig56-02-docking.png)
+![图 2 对接精度](figs/nfig63-02-docking.png)
 
 *图 2：左为三种定位方式的对接偏差；右为对应的对接成功率。*
 
@@ -94,7 +94,7 @@ level: 进阶
 | 普通铜片（氧化） | 66% | 0.4A | 5h |
 | 弹性铜片 + 清氧化 | 97% | 1.6A | 1.25h |
 
-![图 3 两个坑](figs/fig56-03-pitfalls.png)
+![图 3 两个坑](figs/nfig63-03-pitfalls.png)
 
 *图 3：左为桩被移动时重记位置的收益；右为触点氧化对接触率与充电速度的影响。*
 
@@ -143,7 +143,7 @@ level: 进阶
 ## 延伸阅读
 
 - 本栏目目录：[创客教程目录](index.md)；配套脚本 `battery_rescue_demo.py`，运行 `python3 battery_rescue_demo.py --plot` 复现全部数字与三张图
-- 上一篇：[第 55 篇 异常检测：漏水/烟雾/陌生人闯入](55-anomaly-detection.md)；下一篇见[创客教程目录](index.md)
+- 上一篇：[第62篇 异常检测：漏水/烟雾/陌生人闯入](62-anomaly-detection.md)；下一篇见[创客教程目录](index.md)
 
 **完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
