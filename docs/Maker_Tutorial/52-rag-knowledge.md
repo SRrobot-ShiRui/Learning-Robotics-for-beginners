@@ -157,7 +157,7 @@ Top-3 是甜点——92% 命中、384 token、0.86s。Top-10 只多 4% 命中却
 ## 延伸阅读
 
 - 本栏目目录：[创客教程目录](index.md)；配套脚本 `rag_knowledge_demo.py`，运行 `python3 rag_knowledge_demo.py --plot` 复现全部数字与三张图
-- 上一篇：[第 51 篇 大模型做决策：规则vs模型何时用谁](51-decision-routing.md)；下一篇见[创客教程目录](index.md)
+- 上一篇：[第 51 篇 开放词汇检测：找没训练过的东西](51-open-vocab-detection.md)；下一篇见[创客教程目录](index.md)
 
 **完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
