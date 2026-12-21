@@ -104,7 +104,7 @@ level: 进阶
 ## 延伸阅读
 
 - 本栏目目录：[创客教程目录](index.md)；配套脚本 `relationship_demo.py`，运行 `python3 relationship_demo.py --plot` 复现全部数字与三张图
-- 上一篇：[第 69 篇 对话记忆：隔天还能接着聊](69-dialogue-memory.md)；下一篇：第 71 篇 触摸感知（发布后开放），见[创客教程目录](index.md)
+- 上一篇：[第 69 篇 对话记忆：隔天还能接着聊](69-dialogue-memory.md)；下一篇：[第 71 篇 触摸感知：摸头开心、拍打生气](71-touch-sensing.md)
 
 **完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 

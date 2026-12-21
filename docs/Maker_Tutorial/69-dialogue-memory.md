@@ -105,7 +105,7 @@ level: 进阶
 ## 延伸阅读
 
 - 本栏目目录：[创客教程目录](index.md)；配套脚本 `dialogue_memory_demo.py`，运行 `python3 dialogue_memory_demo.py --plot` 复现全部数字与三张图
-- 上一篇：[第 68 篇 用户档案：认得家人各叫名字](68-user-profile.md)；下一篇：第 70 篇 关系养成（发布后开放），见[创客教程目录](index.md)
+- 上一篇：[第 68 篇 用户档案：认得家人各叫名字](68-user-profile.md)；下一篇：[第 70 篇 关系养成：陪越久越黏你](70-relationship.md)
 
 **完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
