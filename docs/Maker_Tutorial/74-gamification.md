@@ -118,7 +118,7 @@ level: 进阶
 ## 延伸阅读
 
 - 本栏目目录：[创客教程目录](index.md)；配套脚本 `gamification_demo.py`，运行 `python3 gamification_demo.py --plot` 复现全部数字与三张图
-- 上一篇：[第 73 篇 生物节律：早精神、夜休眠](73-biorhythm.md)；下一篇：第 75 篇 宠物行为模仿（发布后开放），见[创客教程目录](index.md)
+- 上一篇：[第 73 篇 生物节律：早精神、夜休眠](73-biorhythm.md)；下一篇：[第 75 篇 宠物行为模仿：像只小宠物跟着转](75-pet-behavior.md)
 
 **完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
