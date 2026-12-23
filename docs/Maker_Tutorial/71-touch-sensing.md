@@ -106,7 +106,7 @@ level: 进阶
 ## 延伸阅读
 
 - 本栏目目录：[创客教程目录](index.md)；配套脚本 `touch_sensing_demo.py`，运行 `python3 touch_sensing_demo.py --plot` 复现全部数字与三张图
-- 上一篇：[第 70 篇 关系养成：陪越久越黏你](70-relationship.md)；下一篇：第 72 篇 主动交互（发布后开放），见[创客教程目录](index.md)
+- 上一篇：[第 70 篇 关系养成：陪越久越黏你](70-relationship.md)；下一篇：[第 72 篇 主动交互：久不理它就凑过来](72-proactive-interaction.md)
 
 **完整内容链接**：<https://blog.csdn.net/2301_81238088/category_13220213.html>
 
